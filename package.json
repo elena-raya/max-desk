@@ -1,0 +1,11 @@
+{
+  "name": "max-desk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A working sample for a Technical Product Manager application: a billing denial case, integration map, specs, client report and 90 day plan on invented data.",
+  "scripts": {
+    "start": "npx --yes serve src",
+    "test": "node --check src/app.js && python3 tests/check_completeness.py"
+  },
+  "author": "Elena Raya"
+}
