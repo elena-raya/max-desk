@@ -1,0 +1,119 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Elena Raya | Technical Product Manager, a working sample for Max AI</title>
+<meta name="description" content="A working sample of how I would approach the Technical Product Manager role at Max AI: a denial case, an integration map, a confidence gate and a 90 day plan. Illustrative data only.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true" width="960" height="540"></canvas>
+
+<header class="top">
+  <a class="logo" href="#overview">Elena Raya</a>
+  <span class="crumb">Technical Product Manager &middot; a working sample for Max AI</span>
+  <div class="topr"><a class="pill white sm" href="mailto:elenaraya.hi@gmail.com">Let's talk</a></div>
+</header>
+
+<div class="shell">
+  <aside class="rail" id="rail" aria-label="Sections"></aside>
+  <main class="stage" id="stage">
+
+    <section class="mod on" id="m-overview" data-title="Welcome" data-sub="A short case first, then the rest of the job with examples.">
+      <div class="intro">
+        <p class="eyebrow">A sample for the Max AI Technical Product Manager role</p>
+        <h1>Denials are climbing on one procedure, and every team has a different theory.</h1>
+        <p class="lede">A dermatology group's practice manager writes in: claims that used to be accepted on the first pass are coming back. You get one sprint. Make a call at each step, then see mine. About five minutes. Every number is invented, and none of it comes from Max AI.</p>
+        <div class="row"><button class="pill dark" data-go="case">Take the case</button><button class="pill white" data-go="integrations">Jump to the integration map</button></div>
+        <div class="cs" style="margin:22px 0 0"><span>Billing operations roadmap</span><span>Discovery and on-site onboarding</span><span>Specs with a data model, an interface and SQL</span><span>Client reporting as a product</span><span>AI features with a person in the loop</span></div>
+      </div>
+      <p class="eyebrow" style="margin:34px 0 12px">Or explore the rest of how I would work. Tap any tile.</p>
+      <div class="grid g4 map" id="mapgrid"></div>
+    </section>
+
+    <section class="mod" id="m-case" data-title="The case: climbing denials" data-sub="A realistic situation with invented data. Make your call at each step, then see mine.">
+      <div class="cs" id="cstep"></div>
+      <div id="cbody"></div>
+      <div class="row" style="margin-top:16px;justify-content:space-between"><button class="pill ghost sm" id="cback">&larr; Back</button><button class="pill dark sm" id="cnext">Next &rarr;</button></div>
+    </section>
+
+    <section class="mod" id="m-integrations" data-title="Integration map" data-sub="The same visit looks different in every EHR. Where the claim can lose information, and how I would catch it.">
+      <p class="lede2">Max AI's site lists several EHRs and clearinghouses. I do not know how any of them export data, so the four systems below are invented. The method is what I would bring: pick a field, follow it to the claim, and decide what to watch.</p>
+      <div class="card"><div class="tabs" id="ftabs"></div><div id="fbody"></div></div>
+      <div class="card" style="margin-top:16px"><h3 class="h3">A field that quietly stops arriving</h3><p class="muted" style="font-size:14px;margin-bottom:6px">Share of procedure claims that arrived with a lesion count, by invented EHR and week. This is the same data as the case.</p><div id="drift"></div></div>
+      <div class="card" style="margin-top:16px"><h3 class="h3">From finding to a spec engineers can build</h3><p class="muted" style="font-size:14px;margin-bottom:12px">The monitor that would have caught the dropped field, written the way I would hand it to engineering.</p><div class="tabs" id="stabs"></div><div id="sbody"></div></div>
+    </section>
+
+    <section class="mod" id="m-desk" data-title="Claim desk" data-sub="Eight tickets from billers, providers and the practice. Bugs go to a fix track, the rest get ranked.">
+      <div class="desk">
+        <div class="card"><div class="status"><span class="dot" id="dot"></span><span id="stat">Ready</span></div><div id="tickets"></div><div class="row"><button class="pill dark sm" id="run">Analyze tickets</button></div><p class="note">Invented tickets from four teams, including two bugs. Nothing here is real customer data.</p></div>
+        <div id="themes"></div>
+      </div>
+    </section>
+
+    <section class="mod" id="m-roadmap" data-title="Roadmap" data-sub="How the backlog turns into a now, next and later plan.">
+      <p class="lede2">Change impact or effort in the claim desk and this re-ranks. Approved themes get a green outline.</p>
+      <div class="row" style="margin-bottom:18px"><button class="pill dark sm" id="replan">Priorities just changed</button><span class="note" style="margin:0">Scenario: two new providers start at a practice on Monday.</span></div>
+      <div class="card" id="replannote" style="margin-bottom:16px" hidden></div>
+      <div class="road" id="road"></div>
+    </section>
+
+    <section class="mod" id="m-discovery" data-title="Discovery" data-sub="Sit with the people doing the work, then draw today and the version we want.">
+      <div class="grid g2">
+        <div class="card"><div class="tabs" id="flowtabs"><button aria-pressed="true" data-f="now">Today</button><button aria-pressed="false" data-f="want">Desired</button></div><div class="flow" id="flow"></div><div class="kp" id="flowkp"></div></div>
+        <div class="card"><h3 class="h3">What I ask, and what I listen for</h3><div id="qs"></div></div>
+      </div>
+    </section>
+
+    <section class="mod" id="m-onboard" data-title="A week on site" data-sub="How I would bring a new practice onto the product: interview, map, connect, train, go live.">
+      <div class="days" id="days"></div>
+      <div class="grid g2"><div class="card" id="daybody"></div><div class="card"><h3 class="h3">Go-live check</h3><p class="muted" style="font-size:14px;margin-bottom:10px">Friday's decision, made with the practice manager. Tick what is true.</p><div class="uat" id="golive"></div><div id="goverdict"></div></div></div>
+    </section>
+
+    <section class="mod" id="m-align" data-title="Stakeholders" data-sub="What each group needs from me, and what ships by when.">
+      <div class="grid g2">
+        <div class="card"><div class="who" id="who"></div><div id="whobody"></div></div>
+        <div class="card"><h3 class="h3">What ships by week <span id="wk">4</span></h3><input class="range" id="weeks" type="range" min="1" max="8" value="4" aria-label="Weeks until release"><ul class="scope" id="scope"></ul><p class="note" id="scopenote"></p></div>
+      </div>
+    </section>
+
+    <section class="mod" id="m-requirements" data-title="Requirements" data-sub="How I split a theme into releases, stories and a test checklist.">
+      <div class="card"><div class="tabs" id="reqtheme"></div><div class="tabs" id="reqtab"><button aria-pressed="true" data-t="s">Releases</button><button aria-pressed="false" data-t="st">Stories</button><button aria-pressed="false" data-t="u">UAT</button></div><div id="reqbody"></div></div>
+    </section>
+
+    <section class="mod" id="m-kpis" data-title="KPIs" data-sub="Every theme gets a number before we build.">
+      <div class="grid g2" id="kpigrid"></div>
+    </section>
+
+    <section class="mod" id="m-report" data-title="Client report" data-sub="The weekly and monthly report is a product. This is how I would design it, on the same invented data.">
+      <div class="grid g2" style="grid-template-columns:1.25fr 1fr">
+        <div class="card rep"><div class="tabs" id="reptabs"><button data-m="w" aria-pressed="true">Weekly</button><button data-m="m" aria-pressed="false">Monthly</button></div><div class="sel" id="repsel"><label for="repwk" class="muted" style="font-size:13.5px">Week <b id="repwkn" style="color:var(--ink)">8</b></label><input class="range" id="repwk" type="range" min="1" max="8" value="8" style="margin:0;max-width:240px" aria-label="Report week"></div><div id="repbody"></div></div>
+        <div class="card"><h3 class="h3">Design rules I would hold it to</h3><ul class="plain"><li>One number first, with its definition one tap away.</li><li>Every number says what to do about it, or says nothing needs doing.</li><li>Split causes the practice controls from payer behavior.</li><li>The report, the app and support use the same definitions.</li><li>A biller and a practice manager read a draft before it ships.</li><li>Weekly is for action. Monthly is for trend and for the owners.</li></ul>
+        <h3 class="h3" style="margin-top:16px">Definitions</h3><table class="tbl"><tr><td>First-pass acceptance</td><td style="text-align:left">Claims the payer accepts on the first submission, divided by claims submitted.</td></tr><tr><td>Clean claim</td><td style="text-align:left">Passes our checks before it goes out. A separate number from acceptance.</td></tr><tr><td>Days to paid</td><td style="text-align:left">Visit date to payment posted, averaged over paid claims.</td></tr></table></div>
+      </div>
+    </section>
+
+    <section class="mod" id="m-ai" data-title="AI, responsibly" data-sub="Where an agent can act alone, and where a person has to make the call.">
+      <div class="pipe" id="pipe"></div>
+      <div class="card" id="pipebody" style="margin-bottom:16px"></div>
+      <div class="card" style="margin-bottom:16px"><h3 class="h3">The confidence gate is a product decision</h3><p class="muted" style="margin:4px 0 12px;font-size:14px">An AI coder gives each claim line a confidence score. Where you set the line decides how many go straight out and how many wait for a biller. Move it and watch the cost.</p><div id="gate"></div></div>
+      <div class="card"><h3 class="h3">A feature I would spec: gaps flagged while the provider is still in the note</h3><p class="muted" style="margin:4px 0 12px">The feature reads a visit note, fills in the fields it can, and flags what is missing for the provider to confirm. It never writes a number the note does not contain.</p><div class="tabs" id="notes"></div><div class="note-in" id="notein"></div><button class="pill dark sm" id="struct">Check this note</button><dl class="fld off" id="fld"></dl><p class="note">Sample output. No live model runs here. The provider confirms every field. Codes shown are the common ones for illustration, and a professional coder would confirm them.</p></div>
+    </section>
+
+    <section class="mod" id="m-cadence" data-title="First 90 days" data-sub="What I would do in each month.">
+      <div class="grid g3" id="phases"></div>
+    </section>
+
+    <section class="mod" id="m-wrap" data-title="Wrap-up" data-sub="What you just saw, and what I would ask for in week one.">
+      <div class="grid g2">
+        <div class="card"><h3 class="h3">What you just saw</h3><ul class="plain"><li>Start with the claims that failed, then check whether the dashboard agrees.</li><li>Follow one field from the note to the claim in every EHR.</li><li>Watch for a field that quietly stops arriving, and alert on it.</li><li>Split each theme into releases that help on their own.</li><li>Price the confidence gate in minutes of human review.</li><li>Put a number and a guardrail on every theme.</li></ul></div>
+        <div class="card"><h3 class="h3">What I would ask for in week one</h3><ul class="plain"><li>A day beside a biller and an hour with a provider in the same practice.</li><li>A de-identified export of denied claims and their remittances.</li><li>The list of EHR and clearinghouse connections, with known gaps.</li><li>The incident log for integrations over the last quarter.</li><li>One customer who is unhappy and one who is delighted.</li></ul><p class="note">I will spend the first week learning your tools and your vocabulary.</p></div>
+      </div>
+      <div class="card" style="margin-top:16px"><h3 class="h3">Where I have done parts of this before</h3><ul class="plain proof"><li>At a national trade association, I found the same event details copied by hand into six places and replaced them with one record. Staff save 20 to 30 hours a week, and I still own the product.</li><li>For a financial-services client I built web apps over about two years, with Slack alerts, acceptance testing and staff training.</li><li>At Carat Works, a company I co-founded, I set the success metric before launch and rebuilt the dashboards on net cash collected, matched to Stripe.</li></ul><p class="note">I live in New Jersey and can be on site in New York City or at a client's office.</p></div>
+      <div class="card closing"><p>I would like to hear which of these problems you already have.</p><div class="row"><a class="pill dark sm" href="mailto:elenaraya.hi@gmail.com">elenaraya.hi@gmail.com</a><a class="pill white sm" href="https://www.linkedin.com/in/elena-raya/">LinkedIn</a><a class="pill white sm" href="tel:+18566450911">+1 (856) 645-0911</a></div></div>
+    </section>
+
+    <div class="pager"><button class="pill ghost sm" id="back" style="visibility:hidden">&larr; Back</button><span id="pg">1 of 14</span><button class="pill dark sm" id="next">Next &rarr;</button></div>
+    <footer>Built by Elena Raya as a sample for the Technical Product Manager application at Max AI, Inc. Claims, metrics, EHRs and workflows are invented for illustration. Not affiliated with or endorsed by Max AI.</footer>
+  </main>
+</div>
+<script src="app.js"></script>
+</body></html>
